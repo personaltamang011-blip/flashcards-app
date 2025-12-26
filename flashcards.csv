@@ -1,0 +1,43 @@
+"tamangmani012@gmail.com","SARMIMANI-_-MOMDAD-@246810"
+"tamangbishna61@gmail.com","bishnamanitmg@246810"
+"personaltamang011@gmail.com","SARMIMANI---MOMDAD@246810"
+"What is the function of the ""Discover Sources"" tab in NotebookLM?",It allows you to search for and import additional external sources directly into your notebook.
+"A key advantage of NotebookLM is that its responses are grounded in the provided _____, which significantly reduces the chance of AI hallucinations.",sources
+"Why is it crucial to use the ""Save to Notes"" feature for important chat conversations in NotebookLM?","NotebookLM has a privacy policy where it does not save chat history, so conversations will be lost if not saved to notes."
+Which feature in NotebookLM's Studio section generates an AI podcast with two hosts to discuss your selected sources?,The Audio Overview feature.
+"Besides listening, what interactive capability does the Audio Overview (AI podcast) feature offer?",You can join the conversation in an interactive mode and ask the AI hosts follow-up questions.
+"The presenter's pro-tip for rapid learning involves downloading the audio overview, transcribing it in _____, and then condensing it.",Google AI Studio
+Which Studio feature is best for visualizing how different pieces of information in your sources are connected?,The Mind Map feature.
+"In NotebookLM's reports, the _____ format is designed to help you learn more deeply by providing a quiz, essay questions, and a glossary.",Study Guide
+A powerful workflow in NotebookLM is to generate a report (like a study guide) and then select _____ to be able to chat with it and ask it specific questions.,Convert to source
+What is the powerful iterative loop within NotebookLM for refining information and diving deeper into a topic?,"The loop involves adding your own notes or saving chat summaries, and then converting those notes back into a new source to query against."
+What is the maximum number of sources you can add in the free tier of NotebookLM?,You can add up to 50 different sources in the free tier.
+What customization options for chat responses and audio overviews are unlocked in the Pro tier of NotebookLM?,"The Pro tier allows you to define conversational style, response length, audio length, and what the AI hosts should focus on."
+The ability to share notebooks and view analytics are features available in the _____ tiers of NotebookLM.,paid (Pro and Enterprise)
+"According to the video, how is the Pro version of NotebookLM typically obtained?","It is typically bundled with a Google product package, such as Google Workspace for Business."
+"For generating high-quality, in-depth research to use as a source in NotebookLM, the video recommends using the tool _____.",Deep Research
+Which AI tool does the presenter recommend for creating high-quality interactive dashboards or visualizations from data exported from NotebookLM?,"Claude, although Gemini or ChatGPT can also be used."
+The video suggests combining NotebookLM with the tool _____ to first generate the content for a slide deck and then to create the actual presentation slides.,Manis
+Term: Product Requirements Prompt,"Definition: A detailed document or prompt that outlines the features and specifications of a product, used to guide AI-assisted coding tools."
+"In the language learning app example, what were the two core MVP features NotebookLM helped identify?",Real-time conversational practice and instant detailed feedback and correction.
+"After using NotebookLM to distill key features into a product requirements prompt, what is the next major step in the app-building workflow?",Inputting the prompt into an AI-assisted coding application like Firebase Studio to build the product.
+The _____ report feature in NotebookLM is useful for automatically generating a list of common questions and answers based on your sources.,FAQs (Frequently Asked Questions)
+What action can you take in the chat interface to focus NotebookLM's analysis on a specific subset of your documents?,You can check or uncheck the boxes next to each source to select only the ones you want the AI to use.
+"According to the AI-generated podcast, what is the single primary pain point users experience with Duolingo?",It doesn't build conversational fluency or a deep understanding of the language.
+How does the AI podcast suggest AI can address the lack of conversational practice in language learning?,"By enabling natural conversation practice with an AI buddy that is always available, patient, and provides immediate, non-judgmental feedback."
+"What is the purpose of generating a ""briefing doc"" report in NotebookLM?",It creates a formal-looking document that can be shared as an executive summary.
+"For sources that contain historical data or a sequence of events, the _____ feature under Reports is especially useful.",Timeline
+The Enterprise tier of NotebookLM offers the same features as Pro but with enhanced _____ and _____ guarantees.,privacy and security
+"In the app development example, user-generated content from sources like Reddit was analyzed to identify customer _____.",pain points
+"The process of using NotebookLM to combine insights from trends, competitor analysis, and user feedback to define features is a form of information _____.",synthesis
+"Which free, Google-owned AI-assisted coding tool was used in the video to build the prototype of the language learning app?",Firebase Studio
+The video states that the graphics generated in the Video Overview feature are _____ to the information presented in the sources.,accurate
+"When exploring a Mind Map in NotebookLM, you can click into different _____ to see the underlying data and connections.",categories
+"After synthesizing all the notes and feedback in the performance review example, what was the final question asked to NotebookLM?","""Should we consider Bobby for promotion based upon all that information?"""
+What is the purpose of using a detailed prompt in ChatGPT or Gemini after distilling features in NotebookLM but before coding?,"To think more deeply about the application, including user journey, tech stack, and customer experience, which leads to a better end result."
+What is a major benefit of NotebookLM providing citations with its answers?,It allows you to easily double-check the sources and verify where the information is coming from.
+How does NotebookLM typically respond when it cannot find an answer to your question within the provided sources?,It explicitly states that the provided sources do not contain the requested information.
+"What organizational best practice is demonstrated by renaming sources with prefixes like ""user"" or ""trends""?",It helps to easily identify and group sources by their content or purpose when chatting with them.
+"The _____ feature in NotebookLM allows you to share your project with collaborators and set their access to either ""full notebook"" or ""chat only"".",Share
+"To view chat activity analytics in a shared notebook, it must be shared with at least _____ other users.",four
+The complete workflow demonstrated in the video takes a user from the initial ideation and research phase to a final _____.,functioning prototype

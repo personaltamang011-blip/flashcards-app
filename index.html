@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NotebookLM Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SARMIMANI FLASHCARDS</h1>
+
+    <!-- Flashcard -->
+    <div id="flashcard-container" class="flashcard">Loading cards...</div>
+
+    <!-- Progress Bar + number -->
+    <div class="progress-wrapper">
+      <span id="progress-text">0/0</span>
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Top Buttons -->
+    <div class="top-buttons">
+      <button id="prev" class="btn">Prev</button>
+      <button id="flip" class="btn flip-btn">Flip</button>
+      <button id="next" class="btn">Next</button>
+    </div>
+
+    <!-- Bottom Buttons -->
+    <button id="shuffle" class="btn full-btn">Shuffle Cards</button>
+    <button id="darkmode" class="btn full-btn">🌙Dark Mode</button>
+  </div>
+
+  <!-- Papa Parse for CSV -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
